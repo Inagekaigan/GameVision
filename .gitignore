@@ -1,0 +1,13 @@
+/.venv/
+/data/
+/runs/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.env
+.env.*
+Thumbs.db
+.DS_Store
